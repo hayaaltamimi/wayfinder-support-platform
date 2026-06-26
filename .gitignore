@@ -1,0 +1,19 @@
+# Java build output
+out/
+build/
+target/
+*.class
+*.jar
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local app data / generated files
+wayfinder-data.ser
+sources.txt
